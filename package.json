@@ -1,0 +1,21 @@
+{
+  "name": "member-management",
+  "version": "1.0.0",
+  "description": "Member Management System",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "cd client && npm start",
+    "setup-db": "node server/setupDb.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
